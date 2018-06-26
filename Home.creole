@@ -1,0 +1,21 @@
+**spring Questions**
+
+# what is IOC
+# Whaat is use of IOC
+# What is DI
+# How we are achiving DI In Spring
+# Sping Bean Scope
+# Annotaion Based/Xml Based Configuration
+# Bean LIfe Cylce,Bean Properties
+# Setter,Getter/Construction Based DI ,When We use,where we use,
+# LIttile bit of Spring MVC
+# Basics of Spring AOP
+
+**{{{Faced InterViewQuestions:}}}**
+
+# Sping Bean Scope(request,prototype,session,singleton,Global Session)
+
+# DI (Injection Types setter,Constructor(DataSource)) && IOC( Container Class are BeanFactory ,ApplicationContext)
+# Bean LIfe Cylce
+# spring mvc Flow
+----
