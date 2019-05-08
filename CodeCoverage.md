@@ -19,13 +19,13 @@ we add in the pom.xml and the File  location is in the targetfolder/site/cobertu
 
 ```        <formats>```
 
-     ```            <format>html</format>```
+     ```  <format>html</format>```
 
-     ```            <format>xml</format>```
+     ``` <format>xml</format>```
 
-    ```        </formats>```
+    ```  </formats>```
 
-    ```     </configuration>```
+    ``` </configuration>```
 
     ``` </plugin>```
 
